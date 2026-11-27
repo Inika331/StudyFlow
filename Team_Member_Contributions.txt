@@ -1,0 +1,10 @@
+STUDYFLOW: AUTOMATED STUDENT TASK PRIORITY & STUDY PLANNER
+Course: Computational Thinking and Programming (2026CSAE100)
+Batch: B4 | Milestone 2 Final Submission
+
+Team-Member Contributions:
+- Divya Bhatt (Test Case Maker and Quality Assurance): Drafted sections of the project, built the test case table, verified outputs, and compiled the final submission file.
+- Niharika Goel (Logic Designer and Algorithm Creator): Made the flowchart diagram covering the program menu and wrote the step-by-step algorithm and priority logic.
+- Inika Jain (Input and Data Handler and Program Lead): Wrote input validation functions, handled tasks.txt file storage, and led core program integration.
+- Prisha Khandelwal (Display Handler and Output Formatter): Wrote display and formatting functions for tabular output, progress bars, and summary reports.
+- All Members: Collaborated on loops, priority calculations, file saving, and testing the final working program.

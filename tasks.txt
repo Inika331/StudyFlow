@@ -1,0 +1,4 @@
+Assignment|Maths|2|3.0|1.5|MEDIUM|OPEN
+Project|Python|6|5.0|0.83|LOW|OPEN
+Tutorial|ECE|2|5.0|2.5|MEDIUM|DONE
+Assignment|Web Dev|6|1.0|0.17|LOW|OPEN
